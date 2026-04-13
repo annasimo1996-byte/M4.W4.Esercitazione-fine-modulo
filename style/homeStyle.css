@@ -1,0 +1,30 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.hero-section {
+   background: linear-gradient(45deg, #2c3034, #495057);
+    color: white;
+    padding: 50px 0;
+}
+
+.cardDescriptionTruncate {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    height: 2.8em; 
+    line-height: 1.4em;
+}
+
+.priceText{
+    font-size: .9em;
+}
