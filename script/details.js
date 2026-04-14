@@ -4,6 +4,7 @@ const id = params.get("id")
 // Controllo di sicurezza
 if (!id) {
     // Se non c'è l'ID, riportiamo l'utente alla home o mostriamo un messaggio
+    alert("Contenuto non disponibile. Tornerai alla Home.");
     window.location.assign("home.html"); 
 }
 
